@@ -58,8 +58,8 @@ class HomeCubit extends Cubit<HomeState>{
 
   Future<void> deleteNote(int id) async {
     try {
-      await vm.deleteNote(id); // Удаляем через ViewModel
-      await init(); // Перезагружаем список, чтобы заметка исчезла
+      await vm.deleteNote(id); 
+      await init(); 
     } catch (e) {
       emit(state.copyWith(error: "Не удалось удалить: $e"));
     }

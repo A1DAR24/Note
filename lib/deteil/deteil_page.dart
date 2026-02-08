@@ -29,7 +29,7 @@ class _DeteilPageState extends State<DeteilPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F8F8), // Светлый фон как на макете
+      backgroundColor: const Color(0xFFF8F8F8),
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
@@ -46,7 +46,6 @@ class _DeteilPageState extends State<DeteilPage> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // Верхняя картинка (замените на ваш путь к ассету)
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 20),
               child: Image.asset(
@@ -56,7 +55,6 @@ class _DeteilPageState extends State<DeteilPage> {
               ),
             ),
             
-            // Контейнер с полями ввода
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Container(
@@ -100,9 +98,7 @@ class _DeteilPageState extends State<DeteilPage> {
                   ),
                 );
 
-                // 2. Проверяем, что виджет еще находится в дереве (безопасность context)
                 if (context.mounted) {
-                  // 3. Закрываем текущий экран и возвращаем результат 'true'
                   Navigator.pop(context, true);
                 }
               },

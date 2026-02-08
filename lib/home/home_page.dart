@@ -18,8 +18,6 @@ class _HomePageState extends State<HomePage> {
   @override
   void initState() {
     super.initState();
-    //  final db = MockDatadase();
-    // final repo = TodoRepositoryImpl(database);
     final vm = HomeViewModel(repo: repository);
     cubit = HomeCubit(vm: vm)..init();
   }
@@ -53,7 +51,6 @@ class _HomePageState extends State<HomePage> {
             appBar: AppBar(title: const Text("Заметки")),
             body: Column(
               children: [
-                // Поле поиска
                 Padding(
                   padding: const EdgeInsets.all(16.0),
                   child: TextField(
@@ -106,7 +103,7 @@ class _HomePageState extends State<HomePage> {
                                 item.createdAt.substring(
                                   0,
                                   16,
-                                ), // Обрезаем лишние миллисекунды для чистоты
+                                ), 
                                 style: const TextStyle(
                                   fontSize: 12,
                                   color: Colors.grey,

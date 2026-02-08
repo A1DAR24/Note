@@ -24,7 +24,7 @@ class _AddPageState extends State<AddPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F8F8), // Светлый фон как на макете
+      backgroundColor: const Color(0xFFF8F8F8), 
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
@@ -41,7 +41,6 @@ class _AddPageState extends State<AddPage> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // Верхняя картинка (замените на ваш путь к ассету)
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 20),
               child: Image.asset(
@@ -51,7 +50,6 @@ class _AddPageState extends State<AddPage> {
               ),
             ),
             
-            // Контейнер с полями ввода
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Container(
@@ -116,7 +114,6 @@ class _AddPageState extends State<AddPage> {
     );
   }
 
-  // Метод для создания стилизованных текстовых полей
   Widget _buildTextField(TextEditingController controller, String hint, {int maxLines = 1}) {
     return TextField(
       controller: controller,

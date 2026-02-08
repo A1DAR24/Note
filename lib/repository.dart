@@ -2,7 +2,7 @@ import 'package:note/database/app_database.dart';
 import 'package:drift/drift.dart';
 
 abstract class NoteRepository {
-  
+
   Future<List<Note>> fetchList();
  Future<int> addNote({required String title, required String description, required String createdAt,});
 
@@ -11,7 +11,6 @@ abstract class NoteRepository {
 }
 
 class NoteRepositoryImpl implements NoteRepository {
-  //обертка над дазой данных
   final AppDatabase db;
 
   NoteRepositoryImpl(this.db);
